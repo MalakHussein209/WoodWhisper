@@ -1,0 +1,57 @@
+.notfound-img {
+  max-height: 400px;
+}
+
+.main-title {
+  color: #2b3e34;
+  font-size: 2rem;
+}
+
+.sub-text {
+  color: #2b3e34;
+  font-size: 1rem;
+}
+
+.home-btn {
+  background-color: #2b3e34;
+  color: white;
+}
+
+/* 📱 mobile */
+@media (max-width: 576px) {
+
+  .notfound-img {
+    max-height: 220px;
+  }
+
+  .main-title {
+    font-size: 1.4rem;
+  }
+
+  .sub-text {
+    font-size: 0.9rem;
+    padding: 0 10px;
+  }
+
+  .home-btn {
+    width: 100%;
+  }
+}
+
+/* 📟 tablet */
+@media (min-width: 577px) and (max-width: 992px) {
+
+  .notfound-img {
+    max-height: 300px;
+  }
+
+  .main-title {
+    font-size: 1.7rem;
+  }
+
+  .sub-text {
+    font-size: 0.95rem;
+    max-width: 80%;
+    margin: auto;
+  }
+}

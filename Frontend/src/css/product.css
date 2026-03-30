@@ -1,0 +1,13 @@
+.card {
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-12px) scale(1.02);
+  box-shadow: 0 20px 40px rgba(40, 90, 63, 0.9);
+}
+
+.card {
+  border-radius: 15px;
+  overflow: hidden;
+}

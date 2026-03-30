@@ -1,0 +1,161 @@
+@media (min-width: 480px) and (max-width: 992px) {
+
+  .section1 {
+    height: auto !important;
+    padding: 50px 0;
+  }
+
+  .row.align-items-center {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .col-4,
+  .col-7 {
+    width: 100% !important;
+    max-width: 100%;
+  }
+
+  .col-4 {
+    margin-bottom: 40px;
+  }
+
+  h1 {
+    font-size: 2.3rem;
+  }
+
+  p {
+    font-size: 1rem;
+    max-width: 80%;
+    margin: auto;
+  }
+
+
+  .image-section {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .image-section img {
+    width: 80% !important;   
+    height: auto !important;
+    margin-top: 0 !important;
+  }
+
+  .image-section .d-flex {
+    width: 100%;
+    align-items: center;
+  }
+}
+
+.product-categories {
+  padding: 60px 0;
+  background: #fff;
+}
+
+.container {
+  width: 85%;
+  margin: auto;
+}
+
+.categories-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-auto-rows: 180px;
+  gap: 12px;
+}
+
+.grid-item {
+  position: relative;
+  background-size: 100%;
+  background-position: center;
+  border-radius: 6px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-size 0.7s ease;
+}
+
+.grid-item:hover {
+  background-size: 115%;
+}
+
+
+.grid-item .overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.2);
+  transition: 0.4s ease;
+}
+
+.grid-item:hover .overlay {
+  background: rgba(0, 0, 0, 0.4);
+}
+
+
+.grid-item h3 {
+  position: relative;
+  z-index: 2;
+  color: #fff;
+  font-size: 1.5rem;
+  font-weight: 600;
+  text-align: center;
+  padding: 0 10px;
+}
+
+
+.item1 {
+  grid-column: span 2;
+  grid-row: span 2;
+}
+
+.item2 {
+  grid-column: span 2;
+}
+
+.item5 {
+  grid-column: span 2;
+}
+
+.item8 {
+  grid-column: span 2;
+  grid-row: span 2;
+}
+
+
+@media (max-width: 992px) {
+  .categories-grid {
+    grid-template-columns: repeat(2, 1fr);
+    grid-auto-rows: 200px;
+  }
+
+  .item1,
+  .item2,
+  .item3,
+  .item4,
+  .item5,
+  .item6,
+  .item7,
+  .item8 {
+    grid-column: auto;
+    grid-row: auto;
+  }
+}
+
+
+@media (max-width: 576px) {
+  .categories-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .grid-item {
+    min-height: 180px;
+  }
+
+  .grid-item h3 {
+    font-size: 1.2rem;
+  }
+}

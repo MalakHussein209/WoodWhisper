@@ -1,0 +1,65 @@
+.signup-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.signup-card {
+  background: #fff;
+  padding: 30px;
+  width: 400px;
+  border-radius: 8px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+.signup-card:hover {
+  box-shadow: 0 20px 40px rgba(40, 90, 63, 0.9);
+}
+
+.signup-card h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.signup-card label {
+  display: block;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.signup-card input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+.signup-card button {
+  width: 100%;
+  margin-top: 20px;
+  padding: 10px;
+  background-color: #2b3e34;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.signup-card button:hover {
+  background-color: #16202b;
+}
+
+.signup-card p {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.signup-card a {
+  color: #007bff;
+  text-decoration: none;
+}
